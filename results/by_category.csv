@@ -1,0 +1,17 @@
+group,form,tier,filings,companies,median_days_after_period_end,pct_filed_last_2_business_days,pct_filed_on_deadline_day,pct_filed_after_deadline,nt_notices,nt_per_100_filings,pct_companies_with_any_nt
+biotech_pharma,10-K,all,1334,719,73.0,19.7,11.8,8.4,117,8.8,12.0
+biotech_pharma,10-K,accel,68,,62.5,14.7,10.3,4.4,2,2.9,
+biotech_pharma,10-K,large,281,,57,16.7,8.5,2.5,3,1.1,
+biotech_pharma,10-K,non,985,,80,20.9,12.9,10.4,112,11.4,
+biotech_pharma,10-Q,all,3980,754,42.0,31.3,16.8,5.0,167,4.2,11.9
+biotech_pharma,10-Q,accel,202,,37.0,21.3,13.9,3.5,5,2.5,
+biotech_pharma,10-Q,large,814,,36.0,14.0,7.9,1.0,3,0.4,
+biotech_pharma,10-Q,non,2964,,43.0,36.8,19.4,6.2,159,5.4,
+software,10-K,all,434,243,58.0,17.1,10.8,14.5,63,14.5,17.7
+software,10-K,accel,44,,62.5,13.6,9.1,4.5,2,4.5,
+software,10-K,large,205,,51,9.8,3.4,2.4,3,1.5,
+software,10-K,non,185,,89,25.9,19.5,30.3,58,31.4,
+software,10-Q,all,1308,256,38.0,29.3,16.7,10.1,96,7.3,19.1
+software,10-Q,accel,126,,37.0,24.6,11.9,4.0,3,2.4,
+software,10-Q,large,597,,35,14.1,5.4,1.3,1,0.2,
+software,10-Q,non,585,,44,45.8,29.4,20.3,92,15.7,
